@@ -12,7 +12,7 @@ import vn.hcmut.student.AuthenticationService.user.UserDetails;
  */
 public class App {
     public static void main(String[] args) {
-        Authentication token = new UsernamePasswordAuthenticationToken ("John", "0002");
+        Authentication token = new UsernamePasswordAuthenticationToken ("John", "0001");
         AuthenticationManager manager = new AuthenticationProviderManager();
         Authentication result = manager.authenticate(token);
         printAuth(result);
